@@ -15,7 +15,7 @@ import Header from './Components/Header'
 
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import Counter from './Pages/Counter'
+// import Counter from './Pages/Counter'
 // import Filename from './Pages/Filename'
 import Calculator from './Pages/Calculator'
 // import Login from './Pages/Login'
@@ -26,7 +26,7 @@ function App() {
     <div>
 
       <Header /> 
-<Counter/>
+{/* <Counter/> */}
 <Calculator/>
 <Registration/>
 
