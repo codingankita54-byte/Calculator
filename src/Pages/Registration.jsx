@@ -31,7 +31,7 @@ console.log(show);
  const resetkro = () => {
     
     setName("");
-    setLastname("");
+  
     setMail("");
     setMobile("");
     setPassword("");

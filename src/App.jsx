@@ -1,23 +1,23 @@
 
 import React from 'react'
 
-// import Home from './Pages/Home'
-// import About from './Pages/About'
-// import Contacts from './Pages/Contacts'
-// import Services from './Pages/Services'
-// import ITHiring from './Pages/ITHiring'
-// import BPO from './Pages/BPO'
+import Home from './Pages/Home'
+import About from './Pages/About'
+import Contacts from './Pages/Contacts'
+import Services from './Pages/Services'
+import ITHiring from './Pages/ITHiring'
+import BPO from './Pages/BPO'
 
-// import { Route, Routes } from 'react-router-dom'
+import { Route, Routes } from 'react-router-dom'
 
-// import Footer from './Components/Footer'
-// import Header from './Components/Header'
+import Footer from './Components/Footer'
+import Header from './Components/Header'
 
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-// import Counter from './Pages/Counter'
+import Counter from './Pages/Counter'
 // import Filename from './Pages/Filename'
-// import Calculator from './Pages/Calculator'
+import Calculator from './Pages/Calculator'
 // import Login from './Pages/Login'
 import Registration from './Pages/Registration'
 
@@ -25,29 +25,29 @@ function App() {
   return (
     <div>
 
-      {/* <Header /> */}
-{/* <Counter/> */}
-{/* <Calculator/> */}
+      <Header /> 
+<Counter/>
+<Calculator/>
 <Registration/>
 
-      {/* <Routes> */}
+       <Routes>
 
-        {/* <Route path='/' element={<Home />} /> */}
+        <Route path='/' element={<Home />} /> 
 
-        {/* <Route path='/b' element={<Contacts />} /> */}
+        <Route path='/b' element={<Contacts />} /> 
 
-        {/* <Route path='/about' element={<About />} /> */}
+        <Route path='/about' element={<About />} />
 
-        {/* <Route path='/C' element={<ITHiring />} /> */}
+        <Route path='/C' element={<ITHiring />} />
 
-        {/* <Route path='/Services' element={<Services />} /> */}
+        <Route path='/Services' element={<Services />} />
 
         {/* BPO Page */}
-        {/* <Route path='/bpo' element={<BPO />} /> */}
+        <Route path='/bpo' element={<BPO />} />
 
-      {/* </Routes> */}
+      </Routes>
 
-      {/* <Footer /> */}
+       <Footer />
 
     </div>
   )
