@@ -27,8 +27,6 @@ function App() {
 
       <Header /> 
 {/* <Counter/> */}
-<Calculator/>
-<Registration/>
 
        <Routes>
 
@@ -41,6 +39,9 @@ function App() {
         <Route path='/C' element={<ITHiring />} />
 
         <Route path='/Services' element={<Services />} />
+        <Route path="/calculator" element={<Calculator />} />
+        <Route path="/registration" element={<Registration />} />
+
 
         {/* BPO Page */}
         <Route path='/bpo' element={<BPO />} />

@@ -11,6 +11,10 @@ function Header() {
        <li><Link to = '/about'>About </Link></li>
     <li><Link to = '/b'>Contact</Link></li>
         <li><Link to = '/C'>ITHiring</Link></li>
+               <li><Link to = '/calculator'>Calculator</Link></li>
+        <li><Link to = '/registration'>Registration</Link></li>
+
+      
 
 
         <select

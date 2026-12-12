@@ -36,7 +36,6 @@ console.log(show);
     setMobile("");
     setPassword("");
     setConfirm("");
-    setGender("");
     setShow(false);
   }
 
@@ -62,8 +61,11 @@ console.log(show);
         <br/><br/>
 
 
-       <label>Confirm Password</label>
-     <input type={show?"text":password} value={confirm} placeholder='confirm password' onChange={(e)=>setConfirm(e.target.value)}/>
+        <label>Confirm Password</label>
+        <input type={show ? "text" : "password"} value={confirm}
+          placeholder="Confirm password"
+          onChange={(e) => setConfirm(e.target.value)} />
+
 <button type='button' onClick={() => setShow(!show)} style={{backgroundColor:"red", color:'white',padding:'8px', borderRadius:"5px",marginRight:'15px'}}> 
             {show ? "Hide Password" : "Show Password"}
 
